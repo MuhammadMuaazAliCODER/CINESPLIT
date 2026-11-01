@@ -1,8 +1,6 @@
 # Secrets and local configuration
 backend/.env
 frontend/.env
-.env
-.env.*
 !.env.example
 
 # Python
@@ -19,7 +17,7 @@ dist/
 .vite/
 
 # Editors and operating systems
-.vscode/
 .idea/
 .DS_Store
 Thumbs.db
+config.bat

@@ -4,8 +4,8 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --host 127.0.0.1",
-    "build": "vite build",
+    "dev": "node init && vite --host 127.0.0.1",
+    "build": "node init && vite build && node scripts/prerender-seo.mjs --production",
     "test": "node --test",
     "preview": "vite preview"
   },
